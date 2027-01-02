@@ -1,75 +1,27 @@
-# <p align="center"> Tarun Karn</p>
-<p align="center">
-</p>
+# Hi, I'm Tarun Karn
 
-<!-- Dynamic Typing Animation -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=600&height=70&lines=Hi%2C+I%27m+Tarun+%F0%9F%8C%8F;Java%2C+C%2B%2B+%26+JavaScript+Programmer+%F0%9F%92%BB;Next.js+%26+Full-Stack+Developer+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</p>
+I'm a **Java backend developer**. I build REST APIs with Spring Boot and test how they handle concurrent requests, retries, and failures.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/tarunkarn/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://komarev.com/ghpvc/?username=tarun-karn&color=5A3F97&style=for-the-badge&label=PROFILE+VIEWS" alt="Visitor Count" />
-  </a>
-</p>
+[![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat)](https://www.linkedin.com/in/tarunkarn/)
 
----
+## Featured projects
 
-## 💫 About Me
+### [FlashBook](https://github.com/tarun-karn/FlashBook) · Ticket booking API
 
-Hello! I am **Tarun Karn**, an enthusiastic software developer and dedicated programmer based on Earth 🌏. My GitHub journey is driven by commitment, continuous exploration, and a deep love for building robust systems.
+[![FlashBook build and delivery](https://github.com/tarun-karn/FlashBook/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tarun-karn/FlashBook/actions/workflows/ci.yml) &nbsp; **Java 21 · Spring Boot · PostgreSQL · Docker**
 
-- 💻 **Languages I Love:** Crafting efficient and robust solutions in **Java**, **C++**, and modern **JavaScript**.
-- 🛠️ **Full Stack Enthusiast:** Creating seamless web experiences using **Next.js**, **Node.js**, **TailwindCSS**, and **MongoDB**.
-- 🚀 **Goals:** Continuously solving challenging engineering problems and contributing to meaningful open-source projects.
+What happens when two groups try to book **A1 + A2** and **A2 + A3** at the same time? I used PostgreSQL transactions to make each reservation all-or-nothing. One group gets both seats, and the third seat stays available.
 
----
+Two local benchmark runs with 100 concurrent clients recorded **zero duplicate active seat claims across 9,600 requests**.
 
-## 💻 Tech Stack
+[Explore the architecture](https://github.com/tarun-karn/FlashBook#architecture) · [Compare locking strategies](https://github.com/tarun-karn/FlashBook/blob/main/benchmarks/README.md)
 
-### 🚀 Languages & Runtimes
-<p align="left">
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />&nbsp;
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />&nbsp;
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />&nbsp;
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-</p>
+### [RateGuard](https://github.com/tarun-karn/RateGuard) · Rate limiting API
 
-### 🌐 Frontend & Styling
-<p align="left">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />&nbsp;
-  <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />&nbsp;
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
-</p>
+[![RateGuard tests](https://github.com/tarun-karn/RateGuard/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/tarun-karn/RateGuard/actions/workflows/test.yml) &nbsp; **Java 21 · Spring Boot · Redis · Lua**
 
-### 🗄️ Database
-<p align="left">
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
+I built RateGuard so a client's request limit stays the same even when traffic reaches multiple servers. A Lua script checks and updates the shared counter in Redis in one atomic operation.
 
----
+A local test split **100 requests across two servers** sharing a quota of five requests per 10 seconds. RateGuard allowed **5** and returned `429 Too Many Requests` for the other **95**.
 
-## 🐍 GitHub Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tarun-karn/tarun-karn/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Grid Snake" />
-</p>
-
----
-
-### ✍️ Random Dev Quote
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
-</p>
-
-<br />
-
-<p align="center">
-  Made with 💖 by <a href="https://github.com/tarun-karn">Tarun Karn</a>
-</p>
+[Run the two-server demo](https://github.com/tarun-karn/RateGuard#prove-that-two-servers-share-a-quota) · [Read the test code](https://github.com/tarun-karn/RateGuard/blob/main/scripts/BurstDemo.java)
